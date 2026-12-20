@@ -35,6 +35,7 @@ const LANGS = [
   { name: 'Français', level: 'Courant', pct: 85 },
   { name: 'Anglais', level: 'Bon niveau', pct: 72 },
   { name: 'Espagnol', level: 'Débutant', pct: 30 },
+  { name: 'Italien', level: 'Débutant', pct: 25 },
 ];
 
 export default function About() {
