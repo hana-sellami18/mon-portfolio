@@ -13,6 +13,7 @@ const Hero        = lazy(() => import('./components/Accueil/Hero'));
 const About       = lazy(() => import('./components/Accueil/About'));
 const Experience  = lazy(() => import('./components/Accueil/Experience'));
 const ContactForm = lazy(() => import('./components/Formulaire/FormulaireG6'));
+const VieAssociative = lazy(() => import('./components/Accueil/VieAssociative'));
 
 // Admin
 const Dashboard     = lazy(() => import('./components/Admin/Dashboard'));
@@ -80,6 +81,7 @@ export default function App() {
               <About />
               <Experience />
               <Certificates />
+              <VieAssociative />
               <ContactForm />
             </>
           } />

@@ -6,6 +6,19 @@ import {
 
 const EXPERIENCES = [
   {
+    company: 'Institut International de Technologie (IIT) – Sfax',
+    role: 'Stagiaire en marketing et communication',
+    tech: 'Communication / Marketing digital / Événementiel',
+    period: 'Juil. – Août 2026',
+    location: 'Sfax, Tunisie',
+    badge: null,
+    tasks: [
+      'Participation à l\'organisation d\'événements : journées portes ouvertes, salons et forums.',
+      'Contribution aux actions de communication et de promotion des formations auprès des étudiants.',
+      'Développement de compétences en marketing digital et en travail en équipe.',
+    ],
+  },
+  {
     company: 'ASM – All Soft Multimédia',
     role: 'Développeuse Full-Stack – Projet de Fin d\'Études (PFE)',
     tech: 'Spring Boot / Angular / Flutter / IA',

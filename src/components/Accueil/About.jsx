@@ -1,6 +1,6 @@
 import './About.css';
 import {
-  TbBulb, TbCode, TbCpu, TbDeviceMobile, TbMapPin, TbNetwork, TbSchool, TbSettings, TbTransfer, TbUsers,
+  TbBulb, TbCode, TbCpu, TbDeviceMobile, TbMapPin, TbNetwork, TbSchool, TbSettings, TbTransfer,
 } from 'react-icons/tb';
 
 const SKILLS = {
@@ -68,13 +68,6 @@ export default function About() {
               <div>
                 <strong>Intérêts</strong>
                 <p>Réseaux, intelligence artificielle, piano, voyages & nouvelles cultures</p>
-              </div>
-            </div>
-            <div className="about__bio-card">
-              <div className="about__bio-icon"><TbUsers aria-hidden="true" /></div>
-              <div>
-                <strong>Engagement</strong>
-                <p>Membre active de l'IEEE Student Branch IIT Sfax · Bénévole au Lions Club</p>
               </div>
             </div>
 
