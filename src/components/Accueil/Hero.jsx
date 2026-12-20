@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import './Hero.css';
-import hana from '../../assets/hana.png';
+import hana from '../../assets/hana.jpg';
 
 const scrollTo = (anchor) => {
   const el = document.querySelector(anchor);
