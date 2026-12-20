@@ -6,10 +6,10 @@ export default function Footer() {
       <div className="container footer__inner">
         <div className="footer__brand">
           <span className="footer__logo">Hana<span>.</span></span>
-          <p>Développeuse Full Stack passionnée par l'IA</p>
+          <p>Élève ingénieure ENSEEIHT — Réseaux, systèmes & développement</p>
         </div>
         <div className="footer__links">
-          <a href="mailto:hanasellami18@gmail.com">hanasellami18@gmail.com</a>
+          <a href="mailto:hana.sellami@etu.toulouse.fr">hana.sellami@etu.toulouse.fr</a>
           <a href="https://www.linkedin.com/in/hana-sellami-42459135b/" target="_blank" rel="noreferrer">LinkedIn</a>
           <a href="https://github.com/hana-sellami18" target="_blank" rel="noreferrer">GitHub</a>
         </div>

@@ -110,8 +110,10 @@
 
 /* ===== TEXTE ===== */
 .cert-card__emoji {
-  font-size: 2rem;
+  font-size: 1.5rem;
   padding-top: 4px;
+  color: var(--color-primary);
+  display: flex;
 }
 
 .cert-card__cat {
@@ -270,4 +272,16 @@
   .cert-modal__iframe {
     min-height: 340px;
   }
+}
+.cert-card__issuer,
+.cert-card__date {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.cert-card__link,
+.cert-card__preview-overlay span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }

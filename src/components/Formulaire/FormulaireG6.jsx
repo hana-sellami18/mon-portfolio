@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import styles from './formulaire.module.css';
+import { TbBrandLinkedin, TbMail, TbMapPin, TbPhone } from 'react-icons/tb';
 
 export default function FormulaireG6() {
   const [form, setForm] = useState({ name: '', email: '', subject: '', message: '' });
@@ -31,31 +32,31 @@ export default function FormulaireG6() {
         <div className={styles.grid}>
           <div className={styles.info}>
             <div className={styles.infoCard}>
-              <span>📧</span>
+              <span><TbMail aria-hidden="true" /></span>
               <div>
                 <strong>Email</strong>
-                <a href="mailto:hanasellami18@gmail.com">hanasellami18@gmail.com</a>
+                <a href="mailto:hana.sellami@etu.toulouse.fr">hana.sellami@etu.toulouse.fr</a>
               </div>
             </div>
             <div className={styles.infoCard}>
-              <span>📱</span>
+              <span><TbPhone aria-hidden="true" /></span>
               <div>
                 <strong>Téléphone</strong>
-                <a href="tel:+21628333457">(+216) 28 333 457</a>
+                <a href="tel:+33743688022">+33 7 43 68 80 22</a>
               </div>
             </div>
             <div className={styles.infoCard}>
-              <span>📍</span>
+              <span><TbMapPin aria-hidden="true" /></span>
               <div>
                 <strong>Localisation</strong>
-                <p>Route Tboulbi km 4.5, Sfax, Tunisie</p>
+                <p>Toulouse, France</p>
               </div>
             </div>
             <div className={styles.infoCard}>
-              <span>💼</span>
+              <span><TbBrandLinkedin aria-hidden="true" /></span>
               <div>
                 <strong>LinkedIn</strong>
-                <a href="https://linkedin.com/in/hana-sellami" target="_blank" rel="noreferrer">Hana Sellami</a>
+                <a href="https://www.linkedin.com/in/hana-sellami-42459135b/" target="_blank" rel="noreferrer">Hana Sellami</a>
               </div>
             </div>
           </div>
@@ -105,10 +106,10 @@ export default function FormulaireG6() {
             </div>
 
             {status === 'success' && (
-              <div className={styles.alertSuccess}>✅ Message envoyé avec succès !</div>
+              <div className={styles.alertSuccess}>Message envoyé avec succès !</div>
             )}
             {status === 'error' && (
-              <div className={styles.alertError}>⚠️ Veuillez remplir tous les champs obligatoires.</div>
+              <div className={styles.alertError}>Veuillez remplir tous les champs obligatoires.</div>
             )}
 
             <button

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { CERTIFICATS_DATA } from '../../data/certificatesData';
 import './Certificates.css';
+import { TbBuilding, TbCalendar, TbDownload, TbExternalLink, TbEye, TbSearch, TbX } from 'react-icons/tb';
 
 export default function Certificates() {
   const [selected, setSelected] = useState(null);
@@ -30,16 +31,16 @@ export default function Certificates() {
                     tabIndex={-1}
                   />
                   <div className="cert-card__preview-overlay">
-                    <span>👁 Voir</span>
+                    <span><TbEye aria-hidden="true" /> Voir</span>
                   </div>
                 </div>
               )}
 
-              <div className="cert-card__emoji">{cert.emoji}</div>
+              <div className="cert-card__emoji"><cert.icon aria-hidden="true" /></div>
               <span className="cert-card__cat">{cert.category}</span>
               <h3 className="cert-card__title">{cert.title}</h3>
-              <p className="cert-card__issuer">🏛️ {cert.issuer}</p>
-              <p className="cert-card__date">📅 {cert.date}</p>
+              <p className="cert-card__issuer"><TbBuilding aria-hidden="true" /> {cert.issuer}</p>
+              <p className="cert-card__date"><TbCalendar aria-hidden="true" /> {cert.date}</p>
               <p className="cert-card__desc">{cert.description}</p>
 
               <div className="cert-card__tags">
@@ -51,7 +52,7 @@ export default function Certificates() {
                   className="cert-card__link"
                   onClick={e => { e.stopPropagation(); setSelected(cert); }}
                 >
-                  🔍 Voir le certificat
+                  <TbSearch aria-hidden="true" /> Voir le certificat
                 </button>
               )}
 
@@ -63,7 +64,7 @@ export default function Certificates() {
                   className="cert-card__link"
                   onClick={e => e.stopPropagation()}
                 >
-                  🔗 Vérifier
+                  <TbExternalLink aria-hidden="true" /> Vérifier
                 </a>
               )}
             </div>
@@ -76,8 +77,8 @@ export default function Certificates() {
         <div className="cert-modal" onClick={() => setSelected(null)}>
           <div className="cert-modal__box" onClick={e => e.stopPropagation()}>
             <div className="cert-modal__header">
-              <span>{selected.emoji} {selected.title}</span>
-              <button className="cert-modal__close" onClick={() => setSelected(null)}>✕</button>
+              <span>{selected.title}</span>
+              <button className="cert-modal__close" onClick={() => setSelected(null)} aria-label="Fermer"><TbX aria-hidden="true" /></button>
             </div>
             <iframe
               src={selected.pdfFile}
@@ -89,7 +90,7 @@ export default function Certificates() {
               download
               className="cert-card__link cert-modal__download"
             >
-              ⬇️ Télécharger
+              <TbDownload aria-hidden="true" /> Télécharger
             </a>
           </div>
         </div>

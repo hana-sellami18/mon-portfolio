@@ -18,22 +18,21 @@ export default function Hero() {
 
   return (
     <section className="hero" id="hero" ref={heroRef}>
-      <div className="hero__blob hero__blob--1" />
-      <div className="hero__blob hero__blob--2" />
-
       <div className="container hero__inner">
         <div className="hero__text">
-          <span className="hero__badge">En cours de stage 🌸</span>
+          <span className="hero__eyebrow">ENSEEIHT · Toulouse INP · Parcours ASR</span>
+          <span className="hero__badge">Recherche de stage · juin 2027</span><br />
           <h1 className="hero__title">
             Hana<br />
             <span>Sellami</span>
           </h1>
-          <p className="hero__role">Développeuse Full Stack & Passionnée IA</p>
+          <p className="hero__role">Élève ingénieure en Informatique & Télécommunications</p>
           <p className="hero__desc">
-            Étudiante en licence Génie Logiciel & Systèmes d'Information à l'Institut
-            International de Technologie de Sfax, classée parmi les majors de ma promotion.
-            Rigoureuse et motivée, je conçois des applications web et mobiles modernes
-            avec une curiosité profonde pour l'intelligence artificielle.
+            Élève ingénieure à l'ENSEEIHT (Toulouse INP), parcours Architecture, Systèmes
+            et Réseaux. Après une licence en Génie Logiciel à l'IIT Sfax, parmi les majors
+            de ma promotion, et deux stages en développement full stack et IA, je travaille
+            aujourd'hui sur les réseaux, les systèmes répartis et le matériel (FPGA).
+            Je recherche un stage de 8 à 12 semaines à partir de juin 2027.
           </p>
           <div className="hero__actions">
             <a href="#contact" className="btn btn--primary"
@@ -46,7 +45,7 @@ export default function Hero() {
             </a>
           </div>
           <div className="hero__socials">
-            <a href="mailto:hanasellami18@gmail.com" title="Email">
+            <a href="mailto:hana.sellami@etu.toulouse.fr" title="Email">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
             </a>
             <a href="https://www.linkedin.com/in/hana-sellami-42459135b/" target="_blank" rel="noreferrer" title="LinkedIn">

@@ -1,33 +1,40 @@
 import './About.css';
+import {
+  TbBulb, TbCode, TbCpu, TbDeviceMobile, TbMapPin, TbNetwork, TbSchool, TbSettings, TbTransfer, TbUsers,
+} from 'react-icons/tb';
 
 const SKILLS = {
-  'Développement Web & Mobile': {
-    icon: '💻',
-    items: ['HTML', 'CSS', 'JavaScript', 'React.js', 'Angular', 'PHP', 'ASP.NET', 'C#', 'Python', 'Java', 'API REST', 'Spring Boot', 'Flask', 'Flutter'],
+  'Langages': {
+    icon: TbCode,
+    items: ['Java', 'Python', 'C#', 'TypeScript', 'OCaml', 'VHDL', 'SQL'],
   },
-  'Bases de données & Cloud': {
-    icon: '🗄️',
-    items: ['MySQL', 'SQL', 'Oracle Database', 'Amazon Web Services (AWS)'],
+  'Réseaux & systèmes': {
+    icon: TbNetwork,
+    items: ['TCP/IP', 'OSPF', 'BGP', 'VLAN', 'VPN IPsec', 'DHCP / DNS', 'Kathará', 'FRRouting', 'Cisco Packet Tracer'],
   },
-  'Data & Intelligence Artificielle': {
-    icon: '🤖',
-    items: ['Big Data', 'Machine Learning', 'NLP', 'Talend', 'Power BI', 'Docker'],
+  'Systèmes répartis': {
+    icon: TbTransfer,
+    items: ['Java RMI', 'Sockets TCP', 'Programmation concurrente', 'Intergiciels'],
   },
-  'IoT & Systèmes connectés': {
-    icon: '📡',
-    items: ['Capteurs IoT', 'Intégration systèmes intelligents', 'Collecte & analyse de données'],
+  'Matériel & embarqué': {
+    icon: TbCpu,
+    items: ['FPGA (Nexys 4)', 'SPI', 'UART', 'Machines à états', 'IoT'],
   },
-  'Sécurité & Qualité logicielle': {
-    icon: '🔐',
-    items: ['ISTQB (Software Testing)', 'Gestion des rôles & authentification', 'Sécurité informatique', 'Systèmes distribués'],
+  'Développement web & mobile': {
+    icon: TbDeviceMobile,
+    items: ['Spring Boot', 'Angular', 'Flutter', '.NET', 'Flask', 'API REST', 'JWT'],
+  },
+  'DevOps, données & IA': {
+    icon: TbSettings,
+    items: ['Docker', 'Jenkins (CI/CD)', 'Git', 'AWS', 'MySQL', 'Oracle', 'Machine Learning', 'NLP'],
   },
 };
 
 const LANGS = [
   { name: 'Arabe', level: 'Maternelle', pct: 100 },
-  { name: 'Français', level: 'B2', pct: 72 },
-  { name: 'Anglais', level: 'B2', pct: 72 },
-  { name: 'Espagnol', level: 'A2', pct: 30 },
+  { name: 'Français', level: 'Courant', pct: 85 },
+  { name: 'Anglais', level: 'Bon niveau', pct: 72 },
+  { name: 'Espagnol', level: 'Débutant', pct: 30 },
 ];
 
 export default function About() {
@@ -42,31 +49,32 @@ export default function About() {
           {/* Bio */}
           <div className="about__bio">
             <div className="about__bio-card">
-              <div className="about__bio-icon">🎓</div>
+              <div className="about__bio-icon"><TbSchool aria-hidden="true" /></div>
               <div>
                 <strong>Formation</strong>
-                <p>Licence Génie Logiciel & SI — IIT Sfax (2023 – présent)</p>
+                <p>Diplôme d'ingénieur Informatique & Télécommunications, parcours ASR — ENSEEIHT, Toulouse INP (2026 – 2028)</p>
+                <p>Licence Génie Logiciel & SI — IIT Sfax (2023 – 2026)</p>
               </div>
             </div>
             <div className="about__bio-card">
-              <div className="about__bio-icon">📍</div>
+              <div className="about__bio-icon"><TbMapPin aria-hidden="true" /></div>
               <div>
                 <strong>Localisation</strong>
-                <p>Sfax, Tunisie</p>
+                <p>Toulouse, France</p>
               </div>
             </div>
             <div className="about__bio-card">
-              <div className="about__bio-icon">💡</div>
+              <div className="about__bio-icon"><TbBulb aria-hidden="true" /></div>
               <div>
                 <strong>Intérêts</strong>
-                <p>Intelligence artificielle, piano, voyages & nouvelles cultures</p>
+                <p>Réseaux, intelligence artificielle, piano, voyages & nouvelles cultures</p>
               </div>
             </div>
             <div className="about__bio-card">
-              <div className="about__bio-icon">🌐</div>
+              <div className="about__bio-icon"><TbUsers aria-hidden="true" /></div>
               <div>
-                <strong>IEEE</strong>
-                <p>Membre active — IEEE Student Branch IIT Sfax</p>
+                <strong>Engagement</strong>
+                <p>Membre active de l'IEEE Student Branch IIT Sfax · Bénévole au Lions Club</p>
               </div>
             </div>
 
@@ -92,7 +100,7 @@ export default function About() {
             {Object.entries(SKILLS).map(([cat, { icon, items }]) => (
               <div key={cat} className="about__skill-group">
                 <h4 className="about__skill-cat">
-                  <span className="about__skill-icon">{icon}</span>
+                  <span className="about__skill-icon">{icon({ "aria-hidden": true })}</span>
                   {cat}
                 </h4>
                 <div className="about__skill-tags">

@@ -32,8 +32,16 @@
 }
 
 .about__bio-icon {
-  font-size: 1.4rem;
+  font-size: 1.3rem;
   flex-shrink: 0;
+  color: var(--color-primary);
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-primary-pale);
+  border-radius: var(--radius-md);
 }
 
 .about__bio-card strong {
@@ -129,7 +137,8 @@
 }
 
 .about__skill-icon {
-  font-size: 1rem;
+  font-size: 1.05rem;
+  display: inline-flex;
   text-transform: none;
   letter-spacing: 0;
 }

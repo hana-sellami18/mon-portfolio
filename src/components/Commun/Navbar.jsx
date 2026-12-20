@@ -51,7 +51,7 @@ export default function Navbar() {
     <nav className={`navbar ${scrolled ? 'navbar--scrolled' : ''}`}>
       <div className="navbar__inner">
         <a href="/" className="navbar__logo" onClick={e => handleAnchorClick(e, '#hero')}>
-          <span className="navbar__logo-h">H</span>ana<span className="navbar__logo-dot">.</span>
+          Hana Sellami<span className="navbar__logo-dot">.</span>
         </a>
 
         <ul className={`navbar__links ${menuOpen ? 'navbar__links--open' : ''}`}>
@@ -92,7 +92,7 @@ export default function Navbar() {
             </a>
           </li>
           <li>
-            <a href="/Hana_SELLAMI_CV (3).pdf" download className="navbar__cta">
+            <a href="/Hana_SELLAMI_CV.pdf" download className="navbar__cta">
               Télécharger mon CV
             </a>
           </li>

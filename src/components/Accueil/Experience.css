@@ -18,7 +18,7 @@
 /* Stage en cours — bordure animée + fond légèrement teinté */
 .exp__card--active {
   border-left: 4px solid var(--color-primary);
-  background: linear-gradient(135deg, #fff 85%, var(--color-primary-pale) 100%);
+  background: #fff;
   box-shadow: 0 0 0 2px var(--color-primary-pale);
 }
 
@@ -182,9 +182,16 @@
 }
 
 .proj__emoji {
-  font-size: 2rem;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  color: var(--color-primary);
+  background: var(--color-primary-pale);
+  border-radius: var(--radius-md);
   margin-bottom: 16px;
-  display: block;
 }
 
 .proj__title {
@@ -241,7 +248,7 @@
   align-items: center;
   gap: 5px;
   padding: 6px 14px;
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
   font-size: 0.78rem;
   font-weight: 600;
   cursor: pointer;
@@ -259,13 +266,13 @@
 
 /* 🚀 Démo */
 .proj__btn--demo {
-  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  background: var(--color-primary);
   color: #fff;
 }
 
 /* GitHub */
 .proj__btn--github {
-  background: #1a1a2e;
+  background: var(--color-primary-deep);
   color: #fff;
   border: 1px solid rgba(255, 255, 255, 0.08);
 }
@@ -273,8 +280,8 @@
 /* Détails */
 .proj__btn--details {
   background: transparent;
-  color: var(--color-primary, #6366f1);
-  border: 1.5px solid var(--color-primary, #6366f1);
+  color: var(--color-primary-deep);
+  border: 1px solid var(--color-accent);
 }
 
 .proj__btn--details:hover {
@@ -309,4 +316,21 @@
   .exp__card {
     padding: 20px;
   }
+}
+/* Catégorie + badge "En cours" sur les cartes projet */
+.proj__meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.proj__meta .exp__status-badge {
+  font-size: 0.7rem;
+  padding: 2px 10px;
+}
+
+.exp__location {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
 }
